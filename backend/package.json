@@ -1,3 +1,4 @@
+
 {
   "name": "devai-backend",
   "version": "1.0.0",
@@ -12,4 +13,4 @@
     "openai": "^4.77.0",
     "fflate": "^0.8.2"
   }
-}\n
+}
