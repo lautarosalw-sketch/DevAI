@@ -4,13 +4,16 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
+    "@google/genai": "latest",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
-    "openai": "^4.77.0",
     "fflate": "^0.8.2"
   }
 }
